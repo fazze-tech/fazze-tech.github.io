@@ -2,495 +2,263 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>David Vásquez Pino - Hoja de Vida</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="FAZZE diseña, desarrolla y optimiza soluciones digitales, automatizaciones e infraestructura tecnológica para empresas y emprendedores.">
+    <meta name="theme-color" content="#0B0F19">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="FAZZE | Tecnología que convierte ideas en soluciones">
+    <meta property="og:description" content="Desarrollo de software, automatización e infraestructura digital con propósito.">
+    <meta property="og:url" content="https://david-cmd11.github.io/">
+    <title>FAZZE | Tecnología que convierte ideas en soluciones</title>
+    <link rel="canonical" href="https://david-cmd11.github.io/">
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
 
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#hero" class="nav-logo">DV<span>.</span></a>
-            <div class="nav-links">
-                <a href="#hero">Inicio</a>
-                <a href="#about">Perfil</a>
-                <a href="#experience">Experiencia</a>
-                <a href="#skills">Habilidades</a>
-                <a href="#certifications">Certificaciones</a>
-                <a href="#contact">Contacto</a>
-            </div>
-            <button class="nav-toggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
+    <header class="site-header">
+        <nav class="site-nav container" aria-label="Navegación principal">
+            <a class="brand" href="#inicio" aria-label="FAZZE, ir al inicio">
+                FAZZE<span class="brand-mark" aria-hidden="true">.</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+                <span></span><span></span>
             </button>
-        </div>
-    </nav>
+            <div class="nav-links" id="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#services">Services</a>
+                <a href="#labs">Labs</a>
+                <a href="#nosotros">Nosotros</a>
+                <a class="nav-contact" href="#contacto">Hablemos <span aria-hidden="true">↗</span></a>
+            </div>
+        </nav>
+    </header>
 
-    <section id="hero" class="hero">
-        <div class="hero-bg-shapes">
-            <div class="shape shape-1"></div>
-            <div class="shape shape-2"></div>
-            <div class="shape shape-3"></div>
-        </div>
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="hero-badge">Disponible para nuevos retos</div>
-                <h1 class="hero-title">Hola, soy <span class="highlight">David Vásquez Pino</span></h1>
-                <h2 class="hero-subtitle">Especialista en Soporte Técnico</h2>
-                <p class="hero-description">9 años de experiencia en soporte técnico y gestión de infraestructura digital. Experto en administración de sistemas, ciberseguridad y resolución de incidentes.</p>
-                <div class="hero-contact">
-                    <a href="mailto:davidvpino@outlook.es" class="contact-item">
-                        <i class="fas fa-envelope"></i> davidvpino@outlook.es
+    <main id="main">
+        <section class="hero section-shell" id="inicio" aria-labelledby="hero-title">
+            <div class="hero-grid-pattern" aria-hidden="true"></div>
+            <div class="hero-orbit hero-orbit--one" aria-hidden="true"></div>
+            <div class="hero-orbit hero-orbit--two" aria-hidden="true"></div>
+            <div class="hero-content container">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="status-pip" aria-hidden="true"></span> Estudio tecnológico independiente</p>
+                    <h1 id="hero-title">Tecnología que convierte <span>ideas en soluciones.</span></h1>
+                    <p class="hero-description">En FAZZE diseñamos, desarrollamos y optimizamos soluciones digitales que ayudan a empresas y emprendedores a simplificar procesos, mejorar sus herramientas y evolucionar tecnológicamente.</p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#services">Explorar servicios <span aria-hidden="true">↗</span></a>
+                        <a class="button button-quiet" href="#labs">Conocer FAZZE Labs <span aria-hidden="true">→</span></a>
+                    </div>
+                    <div class="hero-note">
+                        <span class="hero-note-line" aria-hidden="true"></span>
+                        <p>Software · Automatización · Infraestructura digital</p>
+                    </div>
+                </div>
+
+                <div class="system-visual" aria-hidden="true">
+                    <div class="system-visual-glow"></div>
+                    <svg class="system-lines" viewBox="0 0 540 500" fill="none">
+                        <path d="M92 124 220 202 358 98 456 178M220 202l-8 156 144-84 100 104M92 124l28 218 92 16m138-260-6 176 122-96" />
+                        <path d="m120 342 92-140 150 56 94-80" />
+                        <circle cx="92" cy="124" r="4" /><circle cx="220" cy="202" r="4" />
+                        <circle cx="358" cy="98" r="4" /><circle cx="456" cy="178" r="4" />
+                        <circle cx="212" cy="358" r="4" /><circle cx="356" cy="274" r="4" />
+                        <circle cx="456" cy="378" r="4" /><circle cx="120" cy="342" r="4" />
+                    </svg>
+                    <div class="visual-card visual-card--code">
+                        <div class="visual-card-top"><span></span><span></span><span></span><b>fazze.system</b></div>
+                        <div class="code-lines">
+                            <p><i>01</i><span class="code-purple">const</span> idea = <span class="code-blue">"tu reto"</span>;</p>
+                            <p><i>02</i><span class="code-purple">const</span> solution = <span class="code-cyan">build</span>(idea);</p>
+                            <p><i>03</i><span class="code-purple">await</span> solution.<span class="code-cyan">evolve</span>();</p>
+                            <p><i>04</i><span class="code-muted">// listo para crecer</span></p>
+                        </div>
+                    </div>
+                    <div class="visual-node visual-node--main"><span>F</span></div>
+                    <div class="visual-node visual-node--top"><span>API</span></div>
+                    <div class="visual-node visual-node--right"><span>↗</span></div>
+                    <div class="visual-node visual-node--bottom"><span>{ }</span></div>
+                    <div class="visual-coordinate">04° 42' N<br>74° 04' W</div>
+                </div>
+            </div>
+            <div class="hero-bottom container">
+                <span>Un equipo pequeño. Ideas que pueden escalar.</span>
+                <a href="#services">Desliza para explorar <span aria-hidden="true">↓</span></a>
+            </div>
+        </section>
+
+        <section class="section section-services" id="services" aria-labelledby="services-title">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow"><span class="section-index">01</span> FAZZE Services</p>
+                    <h2 id="services-title">Soluciones tecnológicas <span>para problemas reales.</span></h2>
+                    <p class="section-intro">Tecnología útil, explicada con claridad y construida alrededor de lo que tu operación realmente necesita.</p>
+                </div>
+                <div class="service-grid">
+                    <article class="service-card">
+                        <div class="card-topline"><span class="card-number">01</span><span class="card-symbol" aria-hidden="true">&lt;/&gt;</span></div>
+                        <h3>Desarrollo de software</h3>
+                        <p>Herramientas digitales pensadas para que tu equipo trabaje mejor y tus procesos respondan a tus necesidades.</p>
+                        <ul>
+                            <li>Aplicaciones web</li>
+                            <li>Herramientas empresariales</li>
+                            <li>Integraciones mediante APIs</li>
+                            <li>Funcionalidades personalizadas</li>
+                        </ul>
+                    </article>
+                    <article class="service-card">
+                        <div class="card-topline"><span class="card-number">02</span><span class="card-symbol" aria-hidden="true">⟳</span></div>
+                        <h3>Automatización</h3>
+                        <p>Menos tareas repetitivas y menos trabajo manual: conectamos herramientas y simplificamos flujos cotidianos.</p>
+                        <ul>
+                            <li>Scripts personalizados</li>
+                            <li>Procesamiento de información</li>
+                            <li>Automatización de reportes</li>
+                            <li>Integración de herramientas</li>
+                        </ul>
+                    </article>
+                    <article class="service-card">
+                        <div class="card-topline"><span class="card-number">03</span><span class="card-symbol" aria-hidden="true">⌘</span></div>
+                        <h3>Infraestructura digital</h3>
+                        <p>Configuramos y cuidamos los entornos que mantienen tus servicios en línea, con atención a la continuidad y el rendimiento.</p>
+                        <ul>
+                            <li>Configuración de entornos Linux</li>
+                            <li>Mantenimiento web</li>
+                            <li>Optimización de servicios</li>
+                            <li>Respaldos y monitoreo</li>
+                        </ul>
+                    </article>
+                    <article class="service-card">
+                        <div class="card-topline"><span class="card-number">04</span><span class="card-symbol" aria-hidden="true">◇</span></div>
+                        <h3>Seguridad y mantenimiento web</h3>
+                        <p>Revisamos aspectos básicos de tu sitio y te damos pasos concretos para mantenerlo actualizado y mejor protegido.</p>
+                        <ul>
+                            <li>Revisión de configuraciones</li>
+                            <li>Diagnósticos básicos de seguridad</li>
+                            <li>Actualizaciones</li>
+                            <li>Recomendaciones de fortalecimiento</li>
+                        </ul>
+                    </article>
+                </div>
+                <div class="section-link-row">
+                    <span>¿Tienes un desafío en mente?</span>
+                    <a class="text-link" href="#contacto">Conversemos sobre tu proyecto <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-labs" id="labs" aria-labelledby="labs-title">
+            <div class="container">
+                <div class="labs-layout">
+                    <div class="section-heading">
+                        <p class="eyebrow"><span class="section-index">02</span> FAZZE Labs</p>
+                        <h2 id="labs-title">Experimentamos.<br><span>Construimos. Evolucionamos.</span></h2>
+                        <p class="section-intro">Un espacio para explorar ideas, probar tecnologías y desarrollar productos digitales propios, paso a paso.</p>
+                        <div class="labs-categories" aria-label="Áreas de exploración de FAZZE Labs">
+                            <span>Herramientas para desarrolladores</span>
+                            <span>Automatización y productividad</span>
+                            <span>Aplicaciones web</span>
+                            <span>Experimentos tecnológicos</span>
+                        </div>
+                    </div>
+                    <div class="labs-board">
+                        <div class="labs-board-header"><span class="board-light"></span><span>LAB / EXPLORACIÓN</span><span class="board-status">EN PROCESO</span></div>
+                        <div class="labs-empty-state">
+                            <div class="lab-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+                            <p class="eyebrow">Próximamente</p>
+                            <h3>Ideas en construcción.</h3>
+                            <p>Estamos construyendo nuevas herramientas digitales. Pronto compartiremos nuestros primeros proyectos.</p>
+                        </div>
+                        <div class="labs-board-footer"><span>FAZZE / LABS</span><span>Explorar · Prototipar · Aprender</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <template id="lab-product-card-template">
+            <article class="product-card">
+                <p class="product-status" data-product-status></p>
+                <h3 data-product-name></h3>
+                <p data-product-description></p>
+                <ul class="product-technologies" data-product-technologies aria-label="Tecnologías utilizadas"></ul>
+                <div class="product-links">
+                    <a data-product-github>GitHub</a>
+                    <a data-product-demo>Ver demostración</a>
+                </div>
+            </article>
+        </template>
+
+        <section class="section section-about" id="nosotros" aria-labelledby="about-title">
+            <div class="container about-layout">
+                <div class="about-lead">
+                    <p class="eyebrow"><span class="section-index">03</span> Nosotros</p>
+                    <h2 id="about-title">Tecnología, creatividad e ingeniería <span>con propósito.</span></h2>
+                    <p class="about-statement">FAZZE es una iniciativa independiente que conecta el pensamiento creativo con la ingeniería para resolver retos tecnológicos concretos.</p>
+                </div>
+                <div class="about-detail">
+                    <p>Integramos experiencia en desarrollo web, producción multimedia, soporte tecnológico y programación. Esa mezcla nos ayuda a entender tanto las herramientas como a las personas que las usan.</p>
+                    <p>Nos orientamos a la automatización, la infraestructura digital y la seguridad de aplicaciones: áreas donde una solución bien pensada puede simplificar el trabajo y ayudar a construir mejores servicios.</p>
+                    <div class="about-pillars">
+                        <div><span>01</span><strong>Entender el problema</strong></div>
+                        <div><span>02</span><strong>Diseñar con intención</strong></div>
+                        <div><span>03</span><strong>Mejorar en cada iteración</strong></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-contact" id="contacto" aria-labelledby="contact-title">
+            <div class="container contact-layout">
+                <div class="contact-copy">
+                    <p class="eyebrow"><span class="section-index">04</span> Contacto</p>
+                    <h2 id="contact-title">Hagamos que tu próxima idea <span>tome forma.</span></h2>
+                    <p>Cuéntanos qué necesitas resolver. Revisaremos el contexto y podremos conversar sobre los siguientes pasos.</p>
+                    <a class="contact-email" href="mailto:developer@fazzecreativa.com">
+                        <span class="email-icon" aria-hidden="true">↗</span>
+                        <span><small>Escríbenos directamente</small><strong>developer@fazzecreativa.com</strong></span>
                     </a>
-                    <a href="tel:+573026944407" class="contact-item">
-                        <i class="fas fa-phone"></i> +57 302 694 4407
-                    </a>
-                    <span class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i> Medellín, Colombia
-                    </span>
-                    <a href="https://linkedin.com/in/david-vásquezpino-ab64b02a5/" target="_blank" class="contact-item">
-                        <i class="fab fa-linkedin"></i> LinkedIn
-                    </a>
                 </div>
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Contáctame</a>
-                    <a href="#experience" class="btn btn-secondary"><i class="fas fa-briefcase"></i> Ver Experiencia</a>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <div class="code-window">
-                    <div class="code-header">
-                        <span class="dot red"></span>
-                        <span class="dot yellow"></span>
-                        <span class="dot green"></span>
-                        <span class="code-title">david-vasquez.js</span>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-heading"><span>INICIAR CONVERSACIÓN</span><span aria-hidden="true">↘</span></div>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="contact-name">Nombre</label>
+                            <input id="contact-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="100">
+                        </div>
+                        <div class="form-field">
+                            <label for="contact-email">Correo electrónico</label>
+                            <input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="254">
+                        </div>
                     </div>
-                    <pre class="code-content"><code><span class="kw">const</span> <span class="var">developer</span> = {
-  <span class="prop">nombre</span>: <span class="str">"David Vásquez"</span>,
-  <span class="prop">rol</span>: <span class="str">"Soporte Técnico"</span>,
-  <span class="prop">ubicacion</span>: <span class="str">"Medellín"</span>,
-  <span class="prop">experiencia</span>: <span class="num">9</span>,
-  <span class="prop">habilidades</span>: [
-    <span class="str">"Ciberseguridad"</span>,
-    <span class="str">"WordPress"</span>,
-    <span class="str">"JavaScript"</span>,
-    <span class="str">"PHP"</span>,
-    <span class="str">"MySQL"</span>,
-    <span class="str">"Laravel"</span>
-  ],
-  <span class="fn">trabajar</span>() {
-    <span class="kw">return</span> <span class="str">"Siempre listo para aprender"</span>;
-  }
-};</code></pre>
-                </div>
+                    <div class="form-field">
+                        <label for="contact-service">Tipo de servicio</label>
+                        <select id="contact-service" name="service" required>
+                            <option value="" selected disabled>Selecciona una opción</option>
+                            <option value="Desarrollo de software">Desarrollo de software</option>
+                            <option value="Automatización">Automatización</option>
+                            <option value="Infraestructura digital">Infraestructura digital</option>
+                            <option value="Seguridad y mantenimiento web">Seguridad y mantenimiento web</option>
+                            <option value="Otro">Otro / aún no lo sé</option>
+                        </select>
+                    </div>
+                    <div class="form-field">
+                        <label for="contact-project">Descripción del proyecto</label>
+                        <textarea id="contact-project" name="project" rows="5" required minlength="10" maxlength="2000" placeholder="¿Qué te gustaría resolver o construir?"></textarea>
+                    </div>
+                    <button class="button button-primary form-submit" type="submit">Preparar correo <span aria-hidden="true">↗</span></button>
+                    <p class="form-note" id="form-note" role="status" aria-live="polite">Al continuar, se abrirá tu aplicación de correo para que revises y envíes el mensaje. El sitio no transmite ni envía tus datos.</p>
+                </form>
             </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="brand" href="#inicio" aria-label="FAZZE, volver al inicio">FAZZE<span class="brand-mark" aria-hidden="true">.</span></a>
+            <p>Tecnología que convierte ideas en soluciones.</p>
+            <a class="footer-top" href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a>
         </div>
-        <div class="scroll-indicator">
-            <a href="#about"><i class="fas fa-chevron-down"></i></a>
-        </div>
-    </section>
-
-    <section id="about" class="section about">
-        <div class="container">
-            <h2 class="section-title">Sobre <span class="highlight">Mí</span></h2>
-            <div class="about-grid">
-                <div class="about-card">
-                    <div class="about-icon"><i class="fas fa-shield-halved"></i></div>
-                    <h3>Ciberseguridad</h3>
-                    <p>Certificado por Cisco con enfoque en garantizar entornos seguros y eficientes. Auditoría web, gestión de vulnerabilidades y respuesta a incidentes.</p>
-                </div>
-                <div class="about-card">
-                    <div class="about-icon"><i class="fas fa-server"></i></div>
-                    <h3>Infraestructura TI</h3>
-                    <p>Administración de sistemas, resolución de incidentes y mantenimiento preventivo. Optimización de infraestructura digital empresarial.</p>
-                </div>
-                <div class="about-card">
-                    <div class="about-icon"><i class="fas fa-code"></i></div>
-                    <h3>Desarrollo Web</h3>
-                    <p>Experiencia en PHP, JavaScript, MySQL, WordPress, Laravel, HTML y CSS. Creación y mantenimiento de plataformas web.</p>
-                </div>
-                <div class="about-card">
-                    <div class="about-icon"><i class="fas fa-headset"></i></div>
-                    <h3>Soporte Técnico</h3>
-                    <p>Apasionado por brindar soluciones rápidas y efectivas a usuarios y empresas, integrando conocimientos de TI y seguridad digital.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="experience" class="section experience">
-        <div class="container">
-            <h2 class="section-title">Experiencia <span class="highlight">Laboral</span></h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>Web Master y Soporte Técnico</h3>
-                            <span class="timeline-date">Mayo 2025 – Noviembre 2025</span>
-                        </div>
-                        <h4 class="timeline-company">JLV Enterprises</h4>
-                        <p class="timeline-location">Sabaneta, Antioquia</p>
-                        <ul class="timeline-list">
-                            <li>Gestión integral de las plataformas creadas en WordPress alojadas en Hostinger y A2 Hosting</li>
-                            <li>Incremento del tráfico orgánico en un 14% en 6 meses mediante técnicas avanzadas de SEO on-page y off-page</li>
-                            <li>Liderazgo en lluvia de ideas en contenido, diseño gráfico y analítica digital</li>
-                            <li>Diseño e implementación de embudos de conversión (funnels) que redujeron el coste en formularios</li>
-                            <li>Gestión de inventarios TI y organización de periféricos</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>Gestor de Plataforma y Soporte Técnico</h3>
-                            <span class="timeline-date">Enero 2021 – Noviembre 2023</span>
-                        </div>
-                        <h4 class="timeline-company">KipClin</h4>
-                        <p class="timeline-location">Medellín, Antioquia</p>
-                        <ul class="timeline-list">
-                            <li>Gestión de soporte de órdenes y actualizaciones de inventario en e-commerce</li>
-                            <li>Administración integral de TI, garantizando optimización y mantenimiento proactivo de la infraestructura digital</li>
-                            <li>Mantenimiento general del sitio web, enfocado en mejora continua y experiencia de usuario</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>Diseñador Front End</h3>
-                            <span class="timeline-date">Septiembre 2020 – Septiembre 2021</span>
-                        </div>
-                        <h4 class="timeline-company">Webcreativa S.A.S</h4>
-                        <p class="timeline-location">Medellín, Antioquia</p>
-                        <ul class="timeline-list">
-                            <li>Gestión y creación de vistas en Laravel (PHP), usando HTML, CSS, JS</li>
-                            <li>Manipulación de base de datos MySQL</li>
-                            <li>Diseño y creación de páginas web con el CMS WordPress, optimización SEO y de seguridad</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>Diseñador Front End</h3>
-                            <span class="timeline-date">Junio 2019 – Julio 2020</span>
-                        </div>
-                        <h4 class="timeline-company">Incore S.A.S</h4>
-                        <p class="timeline-location">Medellín, Antioquia</p>
-                        <ul class="timeline-list">
-                            <li>Gestión del sistema Odoo (Python), creación y adecuación de sistemas Front End con XHTML, CSS y JS</li>
-                            <li>Manipulación del Back End, Modelo, Vista Controlador en Odoo</li>
-                            <li>Diseño y creación de páginas web con el CMS WordPress, optimización SEO y de seguridad, uso de GitHub para repositorios internos</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>Desarrollador Front End</h3>
-                            <span class="timeline-date">Mayo 2018 – Septiembre 2018</span>
-                        </div>
-                        <h4 class="timeline-company">Four19 Agency</h4>
-                        <p class="timeline-location">Medellín, Antioquia</p>
-                        <ul class="timeline-list">
-                            <li>Gestión del sistema Odoo (Python), creación y adecuación de sistemas Front End con XHTML, CSS y JS</li>
-                            <li>Manipulación del Back End, Modelo, Vista Controlador en Odoo</li>
-                            <li>Diseño y creación de páginas web con el CMS WordPress, optimización SEO y de seguridad, uso de GitHub para repositorios internos</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>Soporte Técnico y Administrador Web</h3>
-                            <span class="timeline-date">Octubre 2017 – Diciembre 2017</span>
-                        </div>
-                        <h4 class="timeline-company">VitalBox S.A.S</h4>
-                        <p class="timeline-location">Medellín, Antioquia</p>
-                        <ul class="timeline-list">
-                            <li>Apoyo en la gestión de campañas publicitarias online y offline para clientes del sector farmacéutico y automoción</li>
-                            <li>Creación de contenidos para blogs corporativos optimizados para SEO</li>
-                            <li>Análisis de competidores y elaboración de informes de benchmarking mensual</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>Soporte Técnico y Front End</h3>
-                            <span class="timeline-date">Enero 2016 – Junio 2017</span>
-                        </div>
-                        <h4 class="timeline-company">VCB S.A.S</h4>
-                        <p class="timeline-location">Medellín, Antioquia</p>
-                        <ul class="timeline-list">
-                            <li>Apoyo en la gestión de campañas publicitarias online y offline para clientes del sector farmacéutico y automoción</li>
-                            <li>Creación de contenidos para blogs corporativos optimizados para SEO</li>
-                            <li>Análisis de competidores y elaboración de informes de benchmarking mensual</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="skills" class="section skills">
-        <div class="container">
-            <h2 class="section-title">Habilidades <span class="highlight">Técnicas</span></h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <div class="skill-icon"><i class="fas fa-shield-halved"></i></div>
-                    <h3>Ciberseguridad</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Auditoría Web</span>
-                        <span class="skill-tag">Gestión de Vulnerabilidades</span>
-                        <span class="skill-tag">Detección de Intrusiones</span>
-                        <span class="skill-tag">Firewalls</span>
-                        <span class="skill-tag">Respuesta a Incidentes</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <div class="skill-icon"><i class="fas fa-code"></i></div>
-                    <h3>Desarrollo Web</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">PHP</span>
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">MySQL</span>
-                        <span class="skill-tag">WordPress</span>
-                        <span class="skill-tag">Laravel</span>
-                        <span class="skill-tag">HTML</span>
-                        <span class="skill-tag">CSS</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <div class="skill-icon"><i class="fas fa-tools"></i></div>
-                    <h3>Herramientas</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Git</span>
-                        <span class="skill-tag">Odoo</span>
-                        <span class="skill-tag">cPanel</span>
-                        <span class="skill-tag">Cloud Services</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <div class="skill-icon"><i class="fas fa-headset"></i></div>
-                    <h3>Soporte TI</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Infraestructura Digital</span>
-                        <span class="skill-tag">Resolución de Incidentes</span>
-                        <span class="skill-tag">Mantenimiento Preventivo</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <div class="skill-icon"><i class="fas fa-users"></i></div>
-                    <h3>Soft Skills</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Aprendizaje Continuo</span>
-                        <span class="skill-tag">Resolución de Problemas</span>
-                        <span class="skill-tag">Trabajo en Equipo</span>
-                        <span class="skill-tag">Comunicación Efectiva</span>
-                        <span class="skill-tag">Gestión de Proyectos</span>
-                        <span class="skill-tag">Análisis de Riesgos</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="skill-bars">
-                <div class="skill-bar">
-                    <div class="skill-info">
-                        <span>WordPress</span>
-                        <span>95%</span>
-                    </div>
-                    <div class="skill-track">
-                        <div class="skill-fill" data-width="95"></div>
-                    </div>
-                </div>
-                <div class="skill-bar">
-                    <div class="skill-info">
-                        <span>JavaScript / PHP</span>
-                        <span>85%</span>
-                    </div>
-                    <div class="skill-track">
-                        <div class="skill-fill" data-width="85"></div>
-                    </div>
-                </div>
-                <div class="skill-bar">
-                    <div class="skill-info">
-                        <span>Ciberseguridad</span>
-                        <span>80%</span>
-                    </div>
-                    <div class="skill-track">
-                        <div class="skill-fill" data-width="80"></div>
-                    </div>
-                </div>
-                <div class="skill-bar">
-                    <div class="skill-info">
-                        <span>Soporte Técnico</span>
-                        <span>90%</span>
-                    </div>
-                    <div class="skill-track">
-                        <div class="skill-fill" data-width="90"></div>
-                    </div>
-                </div>
-                <div class="skill-bar">
-                    <div class="skill-info">
-                        <span>Laravel / MySQL</span>
-                        <span>75%</span>
-                    </div>
-                    <div class="skill-track">
-                        <div class="skill-fill" data-width="75"></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="section education">
-        <div class="container">
-            <h2 class="section-title">Formación <span class="highlight">Académica</span></h2>
-            <div class="education-card">
-                <div class="education-icon"><i class="fas fa-graduation-cap"></i></div>
-                <div class="education-info">
-                    <h3>Tecnólogo en Producción Multimedia</h3>
-                    <h4>Servicio Nacional de Aprendizaje SENA</h4>
-                    <p class="education-date">2013 – 2016</p>
-                    <p class="education-location">Medellín, Colombia</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="certifications" class="section certifications">
-        <div class="container">
-            <h2 class="section-title">Certificaciones <span class="highlight">& Cursos</span></h2>
-            <div class="cert-grid">
-                <div class="cert-card cisco">
-                    <div class="cert-badge"><i class="fas fa-award"></i></div>
-                    <h3>Gestión de Amenazas Cibernéticas</h3>
-                    <p class="cert-provider">Cisco</p>
-                </div>
-                <div class="cert-card cisco">
-                    <div class="cert-badge"><i class="fas fa-award"></i></div>
-                    <h3>Seguridad de Puntos Finales</h3>
-                    <p class="cert-provider">Cisco</p>
-                </div>
-                <div class="cert-card cisco">
-                    <div class="cert-badge"><i class="fas fa-award"></i></div>
-                    <h3>Introducción a la Ciberseguridad</h3>
-                    <p class="cert-provider">Cisco</p>
-                </div>
-                <div class="cert-card cisco">
-                    <div class="cert-badge"><i class="fas fa-award"></i></div>
-                    <h3>Defensa de la Red</h3>
-                    <p class="cert-provider">Cisco</p>
-                </div>
-                <div class="cert-card cisco">
-                    <div class="cert-badge"><i class="fas fa-award"></i></div>
-                    <h3>Analista de Ciberseguridad Júnior</h3>
-                    <p class="cert-provider">Cisco</p>
-                </div>
-                <div class="cert-card udemy">
-                    <div class="cert-badge"><i class="fas fa-certificate"></i></div>
-                    <h3>Manipulación SQL</h3>
-                    <p class="cert-provider">Udemy</p>
-                </div>
-                <div class="cert-card udemy">
-                    <div class="cert-badge"><i class="fas fa-certificate"></i></div>
-                    <h3>Desarrollo Profesional de Temas y Plugins WordPress</h3>
-                    <p class="cert-provider">Udemy</p>
-                </div>
-                <div class="cert-card udemy">
-                    <div class="cert-badge"><i class="fas fa-certificate"></i></div>
-                    <h3>Desarrollo en Laravel</h3>
-                    <p class="cert-provider">Udemy</p>
-                </div>
-                <div class="cert-card udemy">
-                    <div class="cert-badge"><i class="fas fa-certificate"></i></div>
-                    <h3>TypeScript desde 0</h3>
-                    <p class="cert-provider">Udemy</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="section contact">
-        <div class="container">
-            <h2 class="section-title">Trabajemos <span class="highlight">Juntos</span></h2>
-            <div class="contact-grid">
-                <div class="contact-info">
-                    <p class="contact-intro">¿Tienes un proyecto en mente o buscas un profesional en soporte técnico y ciberseguridad? ¡No dudes en contactarme!</p>
-                    <div class="contact-details">
-                        <a href="tel:+573026944407" class="contact-detail-item">
-                            <div class="contact-detail-icon"><i class="fas fa-phone"></i></div>
-                            <div>
-                                <h4>Teléfono</h4>
-                                <p>+57 302 694 4407</p>
-                            </div>
-                        </a>
-                        <a href="mailto:davidvpino@outlook.es" class="contact-detail-item">
-                            <div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
-                            <div>
-                                <h4>Email</h4>
-                                <p>davidvpino@outlook.es</p>
-                            </div>
-                        </a>
-                        <a href="https://linkedin.com/in/david-vásquezpino-ab64b02a5/" target="_blank" class="contact-detail-item">
-                            <div class="contact-detail-icon"><i class="fab fa-linkedin-in"></i></div>
-                            <div>
-                                <h4>LinkedIn</h4>
-                                <p>Conectemos</p>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-                <div class="contact-form-wrapper">
-                    <form class="contact-form" id="contactForm">
-                        <div class="form-group">
-                            <input type="text" id="name" name="name" required placeholder=" ">
-                            <label for="name">Tu nombre</label>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" id="email" name="email" required placeholder=" ">
-                            <label for="email">Tu email</label>
-                        </div>
-                        <div class="form-group">
-                            <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
-                            <label for="message">Tu mensaje</label>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-full"><i class="fas fa-paper-plane"></i> Enviar Mensaje</button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p>&copy; 2025 David Vásquez Pino. Todos los derechos reservados.</p>
-                <div class="footer-social">
-                    <a href="https://linkedin.com/in/david-vásquezpino-ab64b02a5/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="mailto:davidvpino@outlook.es" aria-label="Email"><i class="fas fa-envelope"></i></a>
-                </div>
-            </div>
-        </div>
+        <div class="container footer-bottom"><span>FAZZE Services · FAZZE Labs</span><span>Hecho con intención.</span></div>
     </footer>
-
-    <script src="script.js"></script>
 </body>
 </html>

@@ -1,100 +1,101 @@
-document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener("DOMContentLoaded", () => {
+    document.body.classList.add("has-js");
 
-    const navToggle = document.querySelector('.nav-toggle');
-    const navLinks = document.querySelector('.nav-links');
+    const header = document.querySelector(".site-header");
+    const navToggle = document.querySelector(".nav-toggle");
+    const navLinks = document.querySelector(".nav-links");
 
-    navToggle.addEventListener('click', () => {
-        navToggle.classList.toggle('active');
-        navLinks.classList.toggle('active');
+    const closeMenu = () => {
+        navToggle.setAttribute("aria-expanded", "false");
+        navToggle.setAttribute("aria-label", "Abrir menú");
+        navLinks.classList.remove("is-open");
+    };
+
+    navToggle.addEventListener("click", () => {
+        const isExpanded = navToggle.getAttribute("aria-expanded") === "true";
+        navToggle.setAttribute("aria-expanded", String(!isExpanded));
+        navToggle.setAttribute("aria-label", isExpanded ? "Abrir menú" : "Cerrar menú");
+        navLinks.classList.toggle("is-open", !isExpanded);
     });
 
-    navLinks.querySelectorAll('a').forEach(link => {
-        link.addEventListener('click', () => {
-            navToggle.classList.remove('active');
-            navLinks.classList.remove('active');
-        });
+    navLinks.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", closeMenu);
     });
 
-    const navbar = document.querySelector('.navbar');
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 50) {
-            navbar.style.boxShadow = '0 4px 30px rgba(0, 0, 0, 0.3)';
-        } else {
-            navbar.style.boxShadow = 'none';
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && navToggle.getAttribute("aria-expanded") === "true") {
+            closeMenu();
+            navToggle.focus();
         }
     });
 
-    const skillFills = document.querySelectorAll('.skill-fill');
-    const skillObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                const fill = entry.target;
-                fill.style.width = fill.dataset.width + '%';
-                skillObserver.unobserve(fill);
-            }
+    const updateHeader = () => {
+        header.classList.toggle("is-scrolled", window.scrollY > 12);
+    };
+    updateHeader();
+    window.addEventListener("scroll", updateHeader, { passive: true });
+
+    const navAnchors = [...navLinks.querySelectorAll('a[href^="#"]')];
+    const sections = [...document.querySelectorAll("main section[id]")];
+    if ("IntersectionObserver" in window) {
+        const sectionObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (!entry.isIntersecting) return;
+                navAnchors.forEach((anchor) => {
+                    if (anchor.hash === `#${entry.target.id}`) {
+                        anchor.setAttribute("aria-current", "location");
+                    } else {
+                        anchor.removeAttribute("aria-current");
+                    }
+                });
+            });
+        }, { rootMargin: "-30% 0px -60% 0px" });
+
+        sections.forEach((section) => sectionObserver.observe(section));
+    }
+
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!reduceMotion && "IntersectionObserver" in window) {
+        const revealElements = document.querySelectorAll(
+            ".service-card, .labs-board, .about-detail, .contact-form"
+        );
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach((entry) => {
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+            });
+        }, { threshold: 0.12 });
+
+        revealElements.forEach((element) => {
+            element.classList.add("js-reveal");
+            revealObserver.observe(element);
         });
-    }, { threshold: 0.5 });
+    }
 
-    skillFills.forEach(fill => skillObserver.observe(fill));
+    const contactForm = document.querySelector("#contact-form");
+    const formNote = document.querySelector("#form-note");
+    contactForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (!contactForm.reportValidity()) return;
 
-    const fadeElements = document.querySelectorAll('.about-card, .timeline-content, .cert-card, .skill-category, .contact-detail-item, .education-card');
-    const fadeObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.style.opacity = '1';
-                entry.target.style.transform = 'translateY(0)';
-                fadeObserver.unobserve(entry.target);
-            }
-        });
-    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+        const formData = new FormData(contactForm);
+        const name = formData.get("name").toString().trim();
+        const email = formData.get("email").toString().trim();
+        const service = formData.get("service").toString();
+        const project = formData.get("project").toString().trim();
+        const subject = `Consulta FAZZE: ${service}`;
+        const body = [
+            `Nombre: ${name}`,
+            `Correo: ${email}`,
+            `Tipo de servicio: ${service}`,
+            "",
+            "Descripción del proyecto:",
+            project
+        ].join("\n");
+        const mailto = `mailto:developer@fazzecreativa.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
-    fadeElements.forEach(el => {
-        el.style.opacity = '0';
-        el.style.transform = 'translateY(30px)';
-        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-        fadeObserver.observe(el);
-    });
-
-    const contactForm = document.getElementById('contactForm');
-    contactForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const name = document.getElementById('name').value;
-        const email = document.getElementById('email').value;
-        const message = document.getElementById('message').value;
-
-        const mailtoLink = `mailto:davidvpino@outlook.es?subject=Contacto desde CV - ${encodeURIComponent(name)}&body=${encodeURIComponent(`Nombre: ${name}\nEmail: ${email}\n\n${message}`)}`;
-        window.location.href = mailtoLink;
-
-        const btn = contactForm.querySelector('button');
-        const originalText = btn.innerHTML;
-        btn.innerHTML = '<i class="fas fa-check"></i> Abriendo correo...';
-        btn.style.background = 'var(--success)';
-        setTimeout(() => {
-            btn.innerHTML = originalText;
-            btn.style.background = '';
-            contactForm.reset();
-        }, 3000);
-    });
-
-    const sections = document.querySelectorAll('section[id]');
-    const navLinksAll = document.querySelectorAll('.nav-links a');
-
-    window.addEventListener('scroll', () => {
-        let current = '';
-        sections.forEach(section => {
-            const sectionTop = section.offsetTop - 100;
-            if (window.scrollY >= sectionTop) {
-                current = section.getAttribute('id');
-            }
-        });
-
-        navLinksAll.forEach(link => {
-            link.style.color = '';
-            link.style.background = '';
-            if (link.getAttribute('href') === '#' + current) {
-                link.style.color = 'var(--accent-light)';
-                link.style.background = 'rgba(99, 102, 241, 0.1)';
-            }
-        });
+        formNote.textContent = "Se abrirá tu aplicación de correo con el mensaje preparado. Revísalo y envíalo allí; el sitio no lo envía por ti.";
+        window.location.href = mailto;
     });
 });
