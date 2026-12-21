@@ -27,6 +27,10 @@ html {
     scroll-padding-top: 88px;
 }
 
+img.logoSvg {
+    width: 70%;
+}
+
 body {
     margin: 0;
     background: var(--bg);
